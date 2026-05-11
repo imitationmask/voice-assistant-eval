@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:help.aliyun.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(pip install:*)",
+      "Bash(uv pip:*)",
+      "Bash(uv venv:*)",
+      "Bash(timeout 5 uv run src/asr_eval_mcp/server.py)",
+      "Bash(uv run:*)",
+      "Bash(find /Users/qinghuatong/Documents/in-car-voice-assistant/FunASR -name *wss* -o -name *websocket* -o -name *ws_server*)",
+      "Bash(find /Users/qinghuatong/Documents/in-car-voice-assistant/FunASR -name *.wav -o -name *.mp3)",
+      "Bash(git status:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
