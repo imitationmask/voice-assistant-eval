@@ -17,7 +17,7 @@
 在项目目录下启动 Claude Code，直接说"评测这个音频"即可：
 
 ```
-评测 /Users/qinghuatong/Documents/test.wav
+评测 resources/asr_example.mp3
 ```
 
 ### 方式二：通过 Python 脚本调用
