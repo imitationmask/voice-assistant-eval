@@ -2,7 +2,7 @@
   "mcpServers": {
     "asr-eval": {
       "command": "uv",
-      "args": ["run", "--directory", "/Users/qinghuatong/Documents/in-car-voice-assistant", "src/asr_eval_mcp/server.py"],
+      "args": ["run", "--directory", "/Users/qinghuatong/Documents/voice-assistant-eval", "src/asr_eval_mcp/server.py"],
       "env": {
         "DASHSCOPE_API_KEY": "sk-451e9feb7cd640d1a4648ebaa59199ae"
       }
